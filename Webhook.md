@@ -11,7 +11,10 @@
 3. Go to menu Setup>Notifications
 ![](https://github.com/ericferon/glpi-webhook/blob/master/webhook-screenshot2.png)
 * Enable notifications via webhook
-4. Go to menu Setup>Notifications>Notification templates
+4. Go to menu Setup>Notifications>Notification
+* Add a new notification
+![](https://github.com/ericferon/glpi-webhook/blob/master/webhook-screenshot5.png)
+5. Go to menu Setup>Notifications>Notification templates
 * Add a new template
 ![](https://github.com/ericferon/glpi-webhook/blob/master/webhook-screenshot3.png)
 * Select a type (StatecheckRule, User, Ticket, ...)
