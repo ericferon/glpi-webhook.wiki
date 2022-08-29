@@ -11,10 +11,7 @@
 3. Go to menu Setup>Notifications
 ![](https://github.com/ericferon/glpi-webhook/blob/master/webhook-screenshot2.png)
 * Enable notifications via webhook
-4. Go to menu Setup>Notifications>Notification
-* Add a new notification
-![](https://github.com/ericferon/glpi-webhook/blob/master/webhook-screenshot5.png)
-5. Go to menu Setup>Notifications>Notification templates
+4. Go to menu Setup>Notifications>Notification templates
 * Add a new template
 ![](https://github.com/ericferon/glpi-webhook/blob/master/webhook-screenshot3.png)
 * Select a type (StatecheckRule, User, Ticket, ...)
@@ -24,3 +21,17 @@
 6. Fill in the translation, with tags if needed, in the "Email text body"
 ![](https://github.com/ericferon/glpi-webhook/blob/master/webhook-screenshot4.png)
 This translation will be sent as HTTP body
+7. Go to menu Setup>Notifications>Notifications
+* Add a new notification
+![](https://github.com/ericferon/glpi-webhook/blob/master/webhook-screenshot5.png)
+* Name it
+* Set "Active" to "Yes"
+* Set "Allow response" to "No"
+* Select a type (StatecheckRule, User, Ticket, ...)
+* Select the triggering event
+8. Go to menu Setup>Notifications>Templates
+* Add a template
+![](https://github.com/ericferon/glpi-webhook/blob/master/webhook-screenshot6.png)
+* Choose the mode : "Webhook"
+* Select the notification template
+9. Go to menu Setup>Notifications>Recipients
