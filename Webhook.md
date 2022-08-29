@@ -35,3 +35,6 @@ This translation will be sent as HTTP body
 * Choose the mode : "Webhook"
 * Select the notification template
 9. Go to menu Setup>Notifications>Recipients
+* Assign recipients
+![](https://github.com/ericferon/glpi-webhook/blob/master/webhook-screenshot7.png)
+*Save
