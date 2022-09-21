@@ -20,7 +20,8 @@
 * Add a new translation
 6. Fill in the translation, with tags if needed, in the "Email text body"
 ![](https://github.com/ericferon/glpi-webhook/blob/master/webhook-screenshot4.png)
-This translation will be sent as HTTP body
+* In the "Email HTML body", fill in {}, to avoid warning messages in php log.
+* This translation will be sent as HTTP body
 7. Go to menu Setup>Notifications>Notifications
 * Add a new notification
 ![](https://github.com/ericferon/glpi-webhook/blob/master/webhook-screenshot5.png)
