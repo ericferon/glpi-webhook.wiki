@@ -1,6 +1,6 @@
 # How-to create a webhook 
 
-1. Go to menu Setup>Webhooks configuration
+1. Go to menu Setup>Webhooks configuration<br/>(if needed, grant your profile (even super-admin) to access the plugin's configuration (menu Administration->Profiles->yourProfile->Webhooks Config))
 2. Create an entry
 ![](https://github.com/ericferon/glpi-webhook/blob/master/webhook-screenshot1.png)
 * Select the operation type : POST or PUT
